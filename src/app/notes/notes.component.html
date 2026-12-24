@@ -26,7 +26,10 @@
     
         <br/>
     
-        <button class="add-button" (click)="add(noteTitle.value,noteContent.value); noteTitle.value=''; noteContent.value = ''">
+        <button class="add-button" [disabled]="submitting()" (click)="submit(noteTitle, noteContent)">
           Add Note
         </button>
+        @if (submissionError()) {
+          <p role="alert">{{ submissionError() }}</p>
+        }
       </div>
