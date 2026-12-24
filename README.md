@@ -4,7 +4,7 @@ This project is also hosted on Firebase using a Cloud Firestore database: https:
 
 ## Notebook
 
-Use Node.js 22.22.3+ (22.x) or 24.15.0+ (24.x) and run `npm ci` to install dependencies.
+Use Node.js 24.15.0+ (24.x) or 26+ and run `npm ci` to install dependencies.
 
 ## Development server
 
