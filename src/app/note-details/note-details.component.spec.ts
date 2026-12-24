@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { UpperCasePipe } from '@angular/common';
+import { FormsModule } from '@angular/forms';
+import { RouterModule } from '@angular/router';
 
 import { NoteDetailsComponent } from './note-details.component';
 
@@ -8,7 +11,8 @@ describe('NoteDetailsComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ NoteDetailsComponent ]
+      declarations: [ NoteDetailsComponent ],
+      imports: [FormsModule, RouterModule.forRoot([]), UpperCasePipe]
     })
     .compileComponents();
   });
