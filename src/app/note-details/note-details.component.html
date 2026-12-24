@@ -1,4 +1,5 @@
-<div *ngIf = "note">
+@if (note) {
+<div>
 
     <h2>{{note.title | uppercase }} Details</h2>
     <div><span id = "newLabel"></span>{{note.content}}</div>
@@ -20,4 +21,4 @@
     <button (click)="goBack()">Go Back</button>
 
 </div>
-
+}

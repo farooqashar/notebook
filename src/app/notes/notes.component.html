@@ -1,21 +1,8 @@
-<!DOCTYPE html>
-
-<html>
-
-<!-- The core Firebase JS SDK is always required and must be listed first -->
-<script src="/__/firebase/8.7.1/firebase-app.js"></script>
-
-<!-- TODO: Add SDKs for Firebase products that you want to use
-     https://firebase.google.com/docs/web/setup#available-libraries -->
-
-<!-- Initialize Firebase -->
-<script src="/__/firebase/init.js"></script>
-
-<body>
     <h2>Notes</h2>
     
     <ul class = "notes">
-        <li *ngFor = "let note of notes">
+      @for (note of notes; track note.id) {
+        <li>
             <a routerLink="/notes/{{note.id}}">
                 <span class = "inner">{{note.id}}</span>
                  {{note.title}}
@@ -23,6 +10,7 @@
             <button class="delete" title="Delete Note"
                 (click)="delete(note)">X</button>
         </li>
+      }
     </ul>
     
     <div>
@@ -42,6 +30,3 @@
           Add Note
         </button>
       </div>
-    </body>
-    </html>
-

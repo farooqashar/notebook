@@ -4,7 +4,7 @@ This project is also hosted on Firebase using a Cloud Firestore database: https:
 
 ## Notebook
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 12.1.1.
+Use Node.js 22.22.3+ (22.x) or 24.15.0+ (24.x) and run `npm ci` to install dependencies.
 
 ## Development server
 
@@ -16,7 +16,7 @@ Run `ng generate component component-name` to generate a new component. You can 
 
 ## Build
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Run `npm run build` to generate the static site in `dist/notebook/`. Firebase Hosting uses that directory directly. To deploy, use a separately installed Firebase CLI with `firebase deploy --project notebook-f9308 --only hosting:notebook`.
 
 ## Running unit tests
 

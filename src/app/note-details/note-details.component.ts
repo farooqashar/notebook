@@ -6,6 +6,7 @@ import { NoteService } from "../note.service";
 
 @Component({
   selector: 'app-note-details',
+  standalone: false,
   templateUrl: './note-details.component.html',
   styleUrls: ['./note-details.component.css']
 })
